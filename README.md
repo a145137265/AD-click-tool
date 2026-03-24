@@ -161,6 +161,21 @@ console.log(result);
 - Node.js 18+
 - Playwright
 
+## 支持 / Support
+
+如果这个工具对你有帮助，欢迎技术支持！
+
+### USDT (TRC20)
+```
+TBESgUiYqhXKaPWFV6wD4GL8Yj2cwdt7dm
+```
+
+### 联系我们
+- GitHub Issues: 提出问题和建议
+- 定制开发: 联系获取付费支持
+
+---
+
 ## 许可证
 
 MIT
