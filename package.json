@@ -1,0 +1,13 @@
+{
+  "name": "ad-click-tool",
+  "version": "1.0.0",
+  "description": "Ad visibility detection tool with Playwright",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js --test"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}

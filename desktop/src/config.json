@@ -1,0 +1,28 @@
+{
+  "headless": false,
+  "minVisibility": 50,
+  "minDuration": 1000,
+  "delayBetweenTests": 5,
+  "useProxy": false,
+  "useProxyAPI": false,
+  "proxyAPI": "",
+  "proxy": {
+    "host": "127.0.0.1",
+    "port": 8080,
+    "protocol": "http",
+    "username": "",
+    "password": ""
+  },
+  "ads": [
+    {
+      "name": "Example Ad 1",
+      "url": "https://example.com",
+      "selector": "#ad-banner"
+    },
+    {
+      "name": "Example Ad 2",
+      "url": "https://example.org",
+      "selector": ".advertisement"
+    }
+  ]
+}
